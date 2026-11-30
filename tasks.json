@@ -93,6 +93,17 @@
       "tags": []
     },
     {
+      "id": "xmwpm0o5sm1i",
+      "created": 1795217282128,
+      "title": "Task: remove raditors",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwuyk3yuik2",
       "created": 1795540675350,
       "title": "Cut foam",
@@ -513,17 +524,6 @@
       ]
     },
     {
-      "id": "xmwpm0o5sm1i",
-      "created": 1795217282128,
-      "title": "Task: remove raditors",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "backlog",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwu39tmeykx",
       "created": 1795488127286,
       "title": "Doors Order",
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796035108775
+  "updated": 1796035117143
 }
