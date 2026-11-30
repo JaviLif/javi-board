@@ -82,6 +82,17 @@
       ]
     },
     {
+      "id": "xmwr3ku5i1l8",
+      "created": 1795307242662,
+      "title": "Task: remove windows frames",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "2026-11-26",
+      "tags": []
+    },
+    {
       "id": "xmwr3m0yytww",
       "created": 1795307298154,
       "title": "Task: solar panels routing?",
@@ -337,17 +348,6 @@
       "priority": "medium",
       "col": "progress",
       "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmwr3ku5i1l8",
-      "created": 1795307242662,
-      "title": "Task: remove windows frames",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "backlog",
-      "due": "2026-11-26",
       "tags": []
     },
     {
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796035095422
+  "updated": 1796035104526
 }
