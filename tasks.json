@@ -106,6 +106,19 @@
       ]
     },
     {
+      "id": "xmwvyjxcwo3g",
+      "created": 1795601132960,
+      "title": "Q for Sw Team",
+      "desc": "- How is the contactors welded error being triggered?",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": [
+        "xmwj4oln956w"
+      ]
+    },
+    {
       "id": "xmww6wpc2xlb",
       "created": 1795615166018,
       "title": "Pins for V and T sense. CCS Batt Modules @ celso",
@@ -421,19 +434,6 @@
       ]
     },
     {
-      "id": "xmwvyjxcwo3g",
-      "created": 1795601132960,
-      "title": "Q for Sw Team",
-      "desc": "- How is the contactors welded error being triggered?",
-      "cat": "work",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": [
-        "xmwj4oln956w"
-      ]
-    },
-    {
       "id": "xmww8pu16310",
       "created": 1795618204746,
       "title": "Production. List for serial numbers of items intalled in the machines",
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796034848556
+  "updated": 1796034858581
 }
