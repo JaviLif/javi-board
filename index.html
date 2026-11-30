@@ -84,7 +84,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .col-body.drag-over{background:var(--accent-light);}
 .btn-add-col{margin:4px 8px 10px;padding:7px;border:1.5px dashed var(--border);border-radius:6px;background:none;color:var(--text-muted);font-size:12px;cursor:pointer;text-align:center;transition:all .15s;}
 .btn-add-col:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-light);}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:10px 11px;cursor:grab;box-shadow:var(--shadow);transition:box-shadow .15s;touch-action:none;user-select:none;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:10px 11px;cursor:grab;box-shadow:var(--shadow);transition:box-shadow .15s;touch-action:auto;user-select:none;}
 .card:hover{box-shadow:0 3px 10px rgba(0,0,0,.12);}
 .card.dragging{opacity:.35;cursor:grabbing;}
 .card.touch-drag{box-shadow:var(--shadow-lg);transform:rotate(1.5deg) scale(1.02);z-index:999;position:fixed;pointer-events:none;}
@@ -218,6 +218,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
   .board{flex-direction:row;min-width:max-content;padding-bottom:16px;}
   :root{--col-w:min(272px,86vw);}
   .column{scroll-snap-align:start;flex-shrink:0;}
+  /* Columns scroll vertically on mobile */
+  .col-body{max-height:calc(100svh - 190px);overflow-y:auto;-webkit-overflow-scrolling:touch;}
   .news-grid{grid-template-columns:1fr;padding:12px;}
   .cal-scroll{padding:10px 10px;}
 }
@@ -249,8 +251,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
     </button>
   </nav>
   <div class="sidebar-footer">
-    <div style="text-align:center;font-size:9.5px;font-weight:700;color:var(--text-muted);letter-spacing:.4px;padding:4px 0 2px;opacity:.7">v1.1.0</div>
-    <button class="nav-item" onclick="openSettings()">
+    <div style="text-align:center;font-size:9.5px;font-weight:700;color:var(--text-muted);letter-spacing:.4px;padding:4px 0 2px;opacity:.7">v1.1.1</div>
+    <buttonclass="nav-item" onclick="openSettings()">
       <span class="nav-icon">⚙️</span><span class="nav-label">Settings</span>
     </button>
   </div>
@@ -298,7 +300,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 </div><!-- /app -->
 
 <!-- Version badge -->
-<div id="versionBadge" style="position:fixed;bottom:10px;right:14px;font-size:10.5px;font-weight:700;color:var(--text-muted);background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:3px 9px;z-index:300;letter-spacing:.3px;box-shadow:var(--shadow);user-select:none">v1.1.0</div>
+<div id="versionBadge" style="position:fixed;bottom:10px;right:14px;font-size:10.5px;font-weight:700;color:var(--text-muted);background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:3px 9px;z-index:300;letter-spacing:.3px;box-shadow:var(--shadow);user-select:none">v1.1.1</div>
 
 <!-- Mobile nav -->
 <nav class="bottom-nav">
@@ -407,7 +409,7 @@ const NEWS_CACHE='javi_news_v3', NEWS_TTL=30*60*1000;
 /* ══════ STATE ══════ */
 let tasks=[],cats=[],activeFilter='all',editingTaskId=null,settingsDraft=[],activeTagCatId=null;
 let modalSelectedTags=[];
-let dragId=null,touchClone=null,touchOffX=0,touchOffY=0,insertBeforeId=null;
+let dragId=null,touchClone=null,touchOffX=0,touchOffY=0,insertBeforeId=null,touchTimer=null;
 let activeTab='board',newsArticles=[],newsFilter='all',newsLoading=false;
 let calYear=new Date().getFullYear(),calMonth=new Date().getMonth();
 let sidebarCollapsed=localStorage.getItem('sc')==='1';
@@ -653,7 +655,47 @@ function dropTo(colId){
   dragId=null;insertBeforeId=null;
   saveState();render();
 }
-function onTouchStart(e,tid,srcCard){if(e.touches.length!==1)return;if(e.target.closest('button'))return;dragId=tid;const touch=e.touches[0],rect=srcCard.getBoundingClientRect();touchOffX=touch.clientX-rect.left;touchOffY=touch.clientY-rect.top;touchClone=srcCard.cloneNode(true);touchClone.classList.add('touch-drag');touchClone.style.width=rect.width+'px';touchClone.style.left=(touch.clientX-touchOffX)+'px';touchClone.style.top=(touch.clientY-touchOffY)+'px';document.body.appendChild(touchClone);srcCard.classList.add('dragging');document.addEventListener('touchmove',onTouchMove,{passive:false});document.addEventListener('touchend',onTouchEnd,{once:true});document.addEventListener('touchcancel',onTouchEnd,{once:true});}
+function onTouchStart(e,tid,srcCard){
+  if(e.touches.length!==1)return;
+  if(e.target.closest('button'))return;
+  const touch=e.touches[0];
+  const startX=touch.clientX,startY=touch.clientY;
+  let cancelled=false;
+  // Cancel long-press if finger moves or lifts before 400ms
+  function tryCancel(ev){
+    const t=ev.touches?.[0];
+    if(!t||Math.abs(t.clientX-startX)>8||Math.abs(t.clientY-startY)>8){
+      cancelled=true;clearTimeout(touchTimer);touchTimer=null;
+      srcCard.removeEventListener('touchmove',tryCancel);
+      srcCard.removeEventListener('touchend',cancelEnd);
+      srcCard.removeEventListener('touchcancel',cancelEnd);
+    }
+  }
+  function cancelEnd(){cancelled=true;clearTimeout(touchTimer);touchTimer=null;srcCard.removeEventListener('touchmove',tryCancel);}
+  srcCard.addEventListener('touchmove',tryCancel,{passive:true});
+  srcCard.addEventListener('touchend',cancelEnd,{once:true});
+  srcCard.addEventListener('touchcancel',cancelEnd,{once:true});
+  touchTimer=setTimeout(()=>{
+    touchTimer=null;
+    srcCard.removeEventListener('touchmove',tryCancel);
+    if(cancelled)return;
+    // Haptic feedback if available
+    navigator.vibrate&&navigator.vibrate(40);
+    dragId=tid;
+    const rect=srcCard.getBoundingClientRect();
+    touchOffX=startX-rect.left;touchOffY=startY-rect.top;
+    touchClone=srcCard.cloneNode(true);
+    touchClone.classList.add('touch-drag');
+    touchClone.style.width=rect.width+'px';
+    touchClone.style.left=(startX-touchOffX)+'px';
+    touchClone.style.top=(startY-touchOffY)+'px';
+    document.body.appendChild(touchClone);
+    srcCard.classList.add('dragging');
+    document.addEventListener('touchmove',onTouchMove,{passive:false});
+    document.addEventListener('touchend',onTouchEnd,{once:true});
+    document.addEventListener('touchcancel',onTouchEnd,{once:true});
+  },400);
+}
 function onTouchMove(e){e.preventDefault();const touch=e.touches[0];if(touchClone){touchClone.style.left=(touch.clientX-touchOffX)+'px';touchClone.style.top=(touch.clientY-touchOffY)+'px';}document.querySelectorAll('.col-body').forEach(b=>b.classList.remove('drag-over'));document.elementFromPoint(touch.clientX,touch.clientY)?.closest('.col-body')?.classList.add('drag-over');}
 function onTouchEnd(){document.removeEventListener('touchmove',onTouchMove);if(touchClone){touchClone.remove();touchClone=null;}document.querySelectorAll('.card.dragging').forEach(c=>c.classList.remove('dragging'));document.querySelectorAll('.col-body.drag-over').forEach(b=>{b.classList.remove('drag-over');dropTo(b.dataset.col);});dragId=null;}
 
