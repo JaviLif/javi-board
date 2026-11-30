@@ -82,6 +82,17 @@
       ]
     },
     {
+      "id": "xmwr3m0yytww",
+      "created": 1795307298154,
+      "title": "Task: solar panels routing?",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwj77s11oti",
       "created": 1794829622437,
       "title": "Make Pctures for Stucador",
@@ -410,17 +421,6 @@
       "tags": []
     },
     {
-      "id": "xmwr3m0yytww",
-      "created": 1795307298154,
-      "title": "Task: solar panels routing?",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwnvx52wkfl",
       "created": 1795112981240,
       "title": "Check for heating körpers",
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796034858581
+  "updated": 1796035095422
 }
