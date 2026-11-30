@@ -93,6 +93,17 @@
       "tags": []
     },
     {
+      "id": "xmwuyk3yuik2",
+      "created": 1795540675350,
+      "title": "Cut foam",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwr3m0yytww",
       "created": 1795307298154,
       "title": "Task: solar panels routing?",
@@ -399,17 +410,6 @@
       "tags": []
     },
     {
-      "id": "xmwuyk3yuik2",
-      "created": 1795540675350,
-      "title": "Cut foam",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "backlog",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwuqohf8tl4",
       "created": 1795527442484,
       "title": "Install Electrical Inspectie Panel",
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796035104526
+  "updated": 1796035108775
 }
