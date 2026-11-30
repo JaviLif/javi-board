@@ -14,6 +14,17 @@
       ]
     },
     {
+      "id": "xmww6wpc2xlb",
+      "created": 1795615166018,
+      "title": "Pins for V and T sense. CCS Batt Modules @ celso",
+      "desc": "",
+      "cat": "work",
+      "priority": "high",
+      "col": "progress",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwj4soglp5s",
       "created": 1794825558741,
       "title": "Oil Filter Modification. Richard",
@@ -24,19 +35,6 @@
       "due": "",
       "tags": [
         "xmwj4sjgu6lp"
-      ]
-    },
-    {
-      "id": "xmwj4vlq5xjh",
-      "created": 1794825695165,
-      "title": "Requirements Display(s) W150Fi",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": [
-        "xmwj4tc198a4"
       ]
     },
     {
@@ -66,19 +64,6 @@
         "xmwj4tc198a4",
         "xmwj4oln956w",
         "xmwj4odvgzga"
-      ]
-    },
-    {
-      "id": "xmwj4x4hq1ur",
-      "created": 1794825766142,
-      "title": "12V Fuse Box Implementation",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "done",
-      "due": "",
-      "tags": [
-        "xmwj4x4hq1ev"
       ]
     },
     {
@@ -154,41 +139,6 @@
       "tags": []
     },
     {
-      "id": "xmwkv4vc65d5",
-      "created": 1794930263718,
-      "title": "Send aktivitaet Plan to Marianne",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "done",
-      "due": "",
-      "tags": [
-        "xmwkv4vc6uoq"
-      ]
-    },
-    {
-      "id": "xmwkv5i308dw",
-      "created": 1794930293196,
-      "title": "Ask Permission to gemeente for isolation pir 120mm ok?",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "review",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmwm182m634t",
-      "created": 1795000956990,
-      "title": "Check HX Manual",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "done",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwm4g8orq8v",
       "created": 1795006376955,
       "title": "Stukador Quotes",
@@ -213,38 +163,49 @@
       ]
     },
     {
-      "id": "xmwnvx52wkfl",
-      "created": 1795112981240,
-      "title": "Check for heating körpers",
+      "id": "xmwj4vlq5xjh",
+      "created": 1794825695165,
+      "title": "Requirements Display(s) W150Fi",
       "desc": "",
-      "cat": "house",
+      "cat": "work",
       "priority": "medium",
       "col": "todo",
       "due": "",
       "tags": [
-        "xmwkv4vc6uoq"
+        "xmwj4tc198a4"
       ]
     },
     {
       "id": "xmwnw9f9xsc2",
       "created": 1795113554325,
-      "title": "Order Pir gipsplaat + rossete",
-      "desc": "",
+      "title": "Isolation Material Order",
+      "desc": "Check how much and how thick iso Material do we need",
       "cat": "house",
       "priority": "medium",
       "col": "todo",
-      "due": "",
+      "due": "2026-11-24",
       "tags": []
     },
     {
-      "id": "xmwpm0o5sm1i",
-      "created": 1795217282128,
-      "title": "Task: remove raditors",
+      "id": "xmwpm3hkdo7q",
+      "created": 1795217413549,
+      "title": "Task: make holes for elektra",
       "desc": "",
       "cat": "house",
       "priority": "medium",
-      "col": "todo",
-      "due": "",
+      "col": "done",
+      "due": "2026-11-25",
+      "tags": []
+    },
+    {
+      "id": "xmws1js32lot",
+      "created": 1795364300270,
+      "title": "Task: install light on the hall",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "2026-11-25",
       "tags": []
     },
     {
@@ -270,72 +231,6 @@
       "tags": []
     },
     {
-      "id": "xmwpm2cnhtpu",
-      "created": 1795217360525,
-      "title": "Task: remove paperwall",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmwpm2w2melt",
-      "created": 1795217385694,
-      "title": "Task: add gipsplaten on top of windows",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmwpm3hkdo7q",
-      "created": 1795217413549,
-      "title": "Task: make holes for elektra",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmwpm4c6naha",
-      "created": 1795217453231,
-      "title": "Taak: remove old switches",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmwpm6ndm8ei",
-      "created": 1795217561050,
-      "title": "Task: remove fussbidenleiste",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmwr3ku5i1l8",
-      "created": 1795307242662,
-      "title": "Task: remove windows frames",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwr3laecfni",
       "created": 1795307263716,
       "title": "Task: door frame",
@@ -347,17 +242,6 @@
       "tags": []
     },
     {
-      "id": "xmwr3m0yytww",
-      "created": 1795307298154,
-      "title": "Task: solar panels routing?",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwrh5qr2y1k",
       "created": 1795330053038,
       "title": "Measure width wall M room for door frame",
@@ -365,50 +249,6 @@
       "cat": "house",
       "priority": "medium",
       "col": "done",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmws1iyc10pu",
-      "created": 1795364261713,
-      "title": "Task: remove door frame",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmws1jefaqxc",
-      "created": 1795364282566,
-      "title": "Task Install electro panel",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmws1js32lot",
-      "created": 1795364300270,
-      "title": "Task: install light on the hall",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmws4lfaaks9",
-      "created": 1795369415842,
-      "title": "Task build hanging door",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
       "due": "",
       "tags": []
     },
@@ -465,17 +305,6 @@
       ]
     },
     {
-      "id": "xmwu39tmeykx",
-      "created": 1795488127286,
-      "title": "Meassure and ordeer doors",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwuipzkdtvs",
       "created": 1795514075725,
       "title": "OBS dbc File @ Celso",
@@ -485,6 +314,271 @@
       "col": "progress",
       "due": "",
       "tags": []
+    },
+    {
+      "id": "xmwr3ku5i1l8",
+      "created": 1795307242662,
+      "title": "Task: remove windows frames",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "2026-11-26",
+      "tags": []
+    },
+    {
+      "id": "xmwj4x4hq1ur",
+      "created": 1794825766142,
+      "title": "12V Fuse Box Implementation",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": [
+        "xmwj4x4hq1ev"
+      ]
+    },
+    {
+      "id": "xmwm182m634t",
+      "created": 1795000956990,
+      "title": "Check HX Manual",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwkv4vc65d5",
+      "created": 1794930263718,
+      "title": "Send aktivitaet Plan to Marianne",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": [
+        "xmwkv4vc6uoq"
+      ]
+    },
+    {
+      "id": "xmwpm4c6naha",
+      "created": 1795217453231,
+      "title": "Taak: remove old switches",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "todo",
+      "due": "2026-11-25",
+      "tags": []
+    },
+    {
+      "id": "xmwuyk3yuik2",
+      "created": 1795540675350,
+      "title": "Cut foam",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwuqohf8tl4",
+      "created": 1795527442484,
+      "title": "Install Electrical Inspectie Panel",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "2026-11-24",
+      "tags": []
+    },
+    {
+      "id": "xmwr3m0yytww",
+      "created": 1795307298154,
+      "title": "Task: solar panels routing?",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwnvx52wkfl",
+      "created": 1795112981240,
+      "title": "Check for heating körpers",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": [
+        "xmwkv4vc6uoq"
+      ]
+    },
+    {
+      "id": "xmwvyjxcwo3g",
+      "created": 1795601132960,
+      "title": "Q for Sw Team",
+      "desc": "- How is the contactors welded error being triggered?",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": [
+        "xmwj4oln956w"
+      ]
+    },
+    {
+      "id": "xmww8pu16310",
+      "created": 1795618204746,
+      "title": "Production. List for serial numbers of items intalled in the machines",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmws1iyc10pu",
+      "created": 1795364261713,
+      "title": "Task: remove door frame",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwpm2cnhtpu",
+      "created": 1795217360525,
+      "title": "Task: remove paperwall",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwuqrks5er0",
+      "created": 1795527586805,
+      "title": "Task: Plaster everything",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwpm2w2melt",
+      "created": 1795217385694,
+      "title": "Task: add gipsplaten on top of windows",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwpm6ndm8ei",
+      "created": 1795217561050,
+      "title": "Task: remove fussbidenleiste",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwype1bzwsa",
+      "created": 1795767140159,
+      "title": "Check if bms error triggers state machine error",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": [
+        "xmwj4sjgu6lp"
+      ]
+    },
+    {
+      "id": "xmwpm0o5sm1i",
+      "created": 1795217282128,
+      "title": "Task: remove raditors",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwu39tmeykx",
+      "created": 1795488127286,
+      "title": "Doors Order",
+      "desc": "Meassure and ordeer doors",
+      "cat": "house",
+      "priority": "high",
+      "col": "progress",
+      "due": "2026-11-24",
+      "tags": []
+    },
+    {
+      "id": "xmwuqmq3g8ct",
+      "created": 1795527360412,
+      "title": "Electrical Order",
+      "desc": "Measure and count how many Ib",
+      "cat": "house",
+      "priority": "high",
+      "col": "progress",
+      "due": "2026-11-24",
+      "tags": []
+    },
+    {
+      "id": "xmws4lfaaks9",
+      "created": 1795369415842,
+      "title": "Task build hanging door",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmwkv5i308dw",
+      "created": 1794930293196,
+      "title": "Ask Permission to gemeente for isolation pir 120mm ok?",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "review",
+      "due": "",
+      "tags": []
+    },
+    {
+      "id": "xmx34azz2vik",
+      "created": 1796034057374,
+      "title": "RDS Sensor",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": [
+        "xmwj4sjgu6lp"
+      ]
     }
   ],
   "cats": [
@@ -539,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1795526755208
+  "updated": 1796034058376
 }
