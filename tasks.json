@@ -566,6 +566,19 @@
       "col": "review",
       "due": "",
       "tags": []
+    },
+    {
+      "id": "xmx34azz2vik",
+      "created": 1796034057374,
+      "title": "RDS Sensor",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": [
+        "xmwj4sjgu6lp"
+      ]
     }
   ],
   "cats": [
@@ -620,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1795805129969
+  "updated": 1796034058376
 }
