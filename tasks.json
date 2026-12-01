@@ -69,6 +69,17 @@
       ]
     },
     {
+      "id": "xmwuipzkdtvs",
+      "created": 1795514075725,
+      "title": "OBS dbc File @ Celso",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwj6f4kgan2",
       "created": 1794828285664,
       "title": "To Put Wirtgen IoT System after the TBS",
@@ -375,17 +386,6 @@
       ]
     },
     {
-      "id": "xmwuipzkdtvs",
-      "created": 1795514075725,
-      "title": "OBS dbc File @ Celso",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "progress",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwj4x4hq1ur",
       "created": 1794825766142,
       "title": "12V Fuse Box Implementation",
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796136173099
+  "updated": 1796136192198
 }
