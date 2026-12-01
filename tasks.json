@@ -506,7 +506,7 @@
       "desc": "",
       "cat": "house",
       "priority": "medium",
-      "col": "backlog",
+      "col": "done",
       "due": "",
       "tags": []
     },
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796035129240
+  "updated": 1796136173099
 }
