@@ -69,6 +69,17 @@
       ]
     },
     {
+      "id": "xmwt27nb3z4o",
+      "created": 1795425879999,
+      "title": "Task Amghad: prepare remote flashing CC27 on OBS tesdt bench",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwuipzkdtvs",
       "created": 1795514075725,
       "title": "OBS dbc File @ Celso",
@@ -330,17 +341,6 @@
       "cat": "house",
       "priority": "medium",
       "col": "done",
-      "due": "",
-      "tags": []
-    },
-    {
-      "id": "xmwt27nb3z4o",
-      "created": 1795425879999,
-      "title": "Task Amghad: prepare remote flashing CC27 on OBS tesdt bench",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "progress",
       "due": "",
       "tags": []
     },
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796136192198
+  "updated": 1796136201772
 }
