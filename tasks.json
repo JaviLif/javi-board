@@ -80,6 +80,19 @@
       "tags": []
     },
     {
+      "id": "xmwype1bzwsa",
+      "created": 1795767140159,
+      "title": "Check if bms error triggers state machine error",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": [
+        "xmwj4sjgu6lp"
+      ]
+    },
+    {
       "id": "xmwuipzkdtvs",
       "created": 1795514075725,
       "title": "OBS dbc File @ Celso",
@@ -511,19 +524,6 @@
       "tags": []
     },
     {
-      "id": "xmwype1bzwsa",
-      "created": 1795767140159,
-      "title": "Check if bms error triggers state machine error",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": [
-        "xmwj4sjgu6lp"
-      ]
-    },
-    {
       "id": "xmwu39tmeykx",
       "created": 1795488127286,
       "title": "Doors Order",
@@ -633,5 +633,5 @@
       ]
     }
   ],
-  "updated": 1796136201772
+  "updated": 1796136238460
 }
