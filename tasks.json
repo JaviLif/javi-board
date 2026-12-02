@@ -590,6 +590,19 @@
       "col": "todo",
       "due": "",
       "tags": []
+    },
+    {
+      "id": "xmx61znlwe9k",
+      "created": 1796211567428,
+      "title": "ODS Ask for max charge voltage message",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": [
+        "xmx61znlwdgg"
+      ]
     }
   ],
   "cats": [
@@ -627,6 +640,12 @@
           "label": "HX 90",
           "color": "#0052cc",
           "bg": "#e8f0fe"
+        },
+        {
+          "id": "xmx61znlwdgg",
+          "label": "Token Javi Board",
+          "color": "#0052cc",
+          "bg": "#e8f0fe"
         }
       ]
     },
@@ -644,5 +663,5 @@
       ]
     }
   ],
-  "updated": 1796137683246
+  "updated": 1796211568429
 }
