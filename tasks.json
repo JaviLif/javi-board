@@ -255,19 +255,6 @@
       "tags": []
     },
     {
-      "id": "xmwj4vlq5xjh",
-      "created": 1794825695165,
-      "title": "Requirements Display(s) W150Fi",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": [
-        "xmwj4tc198a4"
-      ]
-    },
-    {
       "id": "xmwnvx52wkfl",
       "created": 1795112981240,
       "title": "Check for heating körpers",
@@ -616,6 +603,19 @@
       "tags": [
         "xmx61znlwdgg"
       ]
+    },
+    {
+      "id": "xmwj4vlq5xjh",
+      "created": 1794825695165,
+      "title": "Requirements Display(s) W150Fi",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "progress",
+      "due": "",
+      "tags": [
+        "xmwj4tc198a4"
+      ]
     }
   ],
   "cats": [
@@ -676,5 +676,5 @@
       ]
     }
   ],
-  "updated": 1796289830734
+  "updated": 1796289839425
 }
