@@ -640,6 +640,19 @@
       "col": "todo",
       "due": "",
       "tags": []
+    },
+    {
+      "id": "xmx7li2uhkk9",
+      "created": 1796304805865,
+      "title": "Alex for everybody",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": [
+        "xmx7lhwi8xdb"
+      ]
     }
   ],
   "cats": [
@@ -683,6 +696,12 @@
           "label": "Token Javi Board",
           "color": "#0052cc",
           "bg": "#e8f0fe"
+        },
+        {
+          "id": "xmx7lhwi8xdb",
+          "label": "SOFTWARE",
+          "color": "#6554c0",
+          "bg": "#ede8ff"
         }
       ]
     },
@@ -700,5 +719,5 @@
       ]
     }
   ],
-  "updated": 1796304781442
+  "updated": 1796304806869
 }
