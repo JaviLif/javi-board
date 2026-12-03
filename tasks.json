@@ -657,7 +657,7 @@
     {
       "id": "xmx7lp2iyqyh",
       "created": 1796305132042,
-      "title": "Create Test List for Factory New machine",
+      "title": "Create Test SW for Factory New machine",
       "desc": "",
       "cat": "work",
       "priority": "medium",
@@ -730,5 +730,5 @@
       ]
     }
   ],
-  "updated": 1796305133048
+  "updated": 1796305293058
 }
