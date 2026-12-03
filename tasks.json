@@ -603,6 +603,19 @@
       "tags": [
         "xmx61znlwdgg"
       ]
+    },
+    {
+      "id": "xmx7cl36hnsk",
+      "created": 1796289829721,
+      "title": "V1800-5 Modell. @ Wirtgen Email",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": [
+        "xmx61znlwdgg"
+      ]
     }
   ],
   "cats": [
@@ -663,5 +676,5 @@
       ]
     }
   ],
-  "updated": 1796211568429
+  "updated": 1796289830734
 }
