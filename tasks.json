@@ -616,6 +616,19 @@
       "tags": [
         "xmwj4tc198a4"
       ]
+    },
+    {
+      "id": "xmx7kve7f8ge",
+      "created": 1796303747499,
+      "title": "ISO 9001 Investigate",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": [
+        "xmx61znlwdgg"
+      ]
     }
   ],
   "cats": [
@@ -676,5 +689,5 @@
       ]
     }
   ],
-  "updated": 1796289839425
+  "updated": 1796303748513
 }
