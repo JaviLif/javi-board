@@ -653,6 +653,17 @@
       "tags": [
         "xmx7lhwi8xdb"
       ]
+    },
+    {
+      "id": "xmx7lp2iyqyh",
+      "created": 1796305132042,
+      "title": "Create Test List for Factory New machine",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": []
     }
   ],
   "cats": [
@@ -719,5 +730,5 @@
       ]
     }
   ],
-  "updated": 1796304806869
+  "updated": 1796305133048
 }
