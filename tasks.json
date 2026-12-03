@@ -14,19 +14,6 @@
       ]
     },
     {
-      "id": "xmwj33durxdx",
-      "created": 1794822698979,
-      "title": "Flow Chart for start up sequence",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "review",
-      "due": "",
-      "tags": [
-        "xmwj4oln956w"
-      ]
-    },
-    {
       "id": "xmwj4soglp5s",
       "created": 1794825558741,
       "title": "Oil Filter Modification. Richard",
@@ -66,6 +53,19 @@
         "xmwj4tc198a4",
         "xmwj4oln956w",
         "xmwj4odvgzga"
+      ]
+    },
+    {
+      "id": "xmwj33durxdx",
+      "created": 1794822698979,
+      "title": "Flow Chart for start up sequence",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": [
+        "xmwj4oln956w"
       ]
     },
     {
@@ -730,5 +730,5 @@
       ]
     }
   ],
-  "updated": 1796309850071
+  "updated": 1796309853103
 }
