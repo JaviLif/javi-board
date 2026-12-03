@@ -629,6 +629,17 @@
       "tags": [
         "xmx61znlwdgg"
       ]
+    },
+    {
+      "id": "xmx7lfdqwvas",
+      "created": 1796304680024,
+      "title": "ISO deadline 20.01.2027",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": []
     }
   ],
   "cats": [
@@ -689,5 +700,5 @@
       ]
     }
   ],
-  "updated": 1796303748513
+  "updated": 1796304681027
 }
