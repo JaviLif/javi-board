@@ -80,6 +80,17 @@
       "tags": []
     },
     {
+      "id": "xmww8pu16310",
+      "created": 1795618204746,
+      "title": "Production. List for serial numbers of items intalled in the machines",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwype1bzwsa",
       "created": 1795767140159,
       "title": "Check if bms error triggers state machine error",
@@ -445,17 +456,6 @@
       "tags": []
     },
     {
-      "id": "xmww8pu16310",
-      "created": 1795618204746,
-      "title": "Production. List for serial numbers of items intalled in the machines",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "backlog",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmws1iyc10pu",
       "created": 1795364261713,
       "title": "Task: remove door frame",
@@ -700,5 +700,5 @@
       ]
     }
   ],
-  "updated": 1796304681027
+  "updated": 1796304781442
 }
