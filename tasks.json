@@ -80,6 +80,19 @@
       "tags": []
     },
     {
+      "id": "xmwtc1s3n0mu",
+      "created": 1795442402435,
+      "title": "OBS DC Charging",
+      "desc": "Why are we hardcoding the max current value?",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": [
+        "xmwj4sjgu6lp"
+      ]
+    },
+    {
       "id": "xmwnb5p1zjb8",
       "created": 1795078108439,
       "title": "W370 Motor Test Set Up For Amghad",
@@ -394,19 +407,6 @@
       "tags": [
         "xmwj4tc198a4",
         "xmwj4oln956w"
-      ]
-    },
-    {
-      "id": "xmwtc1s3n0mu",
-      "created": 1795442402435,
-      "title": "OBS DC Charging",
-      "desc": "Why are we hardcoding the max current value?",
-      "cat": "work",
-      "priority": "medium",
-      "col": "review",
-      "due": "",
-      "tags": [
-        "xmwj4sjgu6lp"
       ]
     },
     {
@@ -730,5 +730,5 @@
       ]
     }
   ],
-  "updated": 1796309846279
+  "updated": 1796309850071
 }
