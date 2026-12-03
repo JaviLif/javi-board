@@ -661,7 +661,7 @@
       "desc": "",
       "cat": "work",
       "priority": "medium",
-      "col": "todo",
+      "col": "progress",
       "due": "",
       "tags": []
     }
@@ -730,5 +730,5 @@
       ]
     }
   ],
-  "updated": 1796305293058
+  "updated": 1796309836048
 }
