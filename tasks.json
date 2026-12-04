@@ -311,7 +311,7 @@
       "desc": "Check how much and how thick iso Material do we need",
       "cat": "house",
       "priority": "medium",
-      "col": "todo",
+      "col": "done",
       "due": "2026-11-24",
       "tags": []
     },
@@ -730,5 +730,5 @@
       ]
     }
   ],
-  "updated": 1796411298365
+  "updated": 1796411302737
 }
