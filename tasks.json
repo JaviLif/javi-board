@@ -298,7 +298,7 @@
       "desc": "",
       "cat": "house",
       "priority": "medium",
-      "col": "todo",
+      "col": "done",
       "due": "",
       "tags": [
         "xmwkv4vc6uoq"
@@ -730,5 +730,5 @@
       ]
     }
   ],
-  "updated": 1796411291284
+  "updated": 1796411298365
 }
