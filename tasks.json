@@ -530,7 +530,7 @@
       "desc": "Meassure and ordeer doors",
       "cat": "house",
       "priority": "high",
-      "col": "progress",
+      "col": "done",
       "due": "2026-11-24",
       "tags": []
     },
@@ -730,5 +730,5 @@
       ]
     }
   ],
-  "updated": 1796411309585
+  "updated": 1796411320838
 }
