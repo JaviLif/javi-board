@@ -664,6 +664,17 @@
       "col": "progress",
       "due": "",
       "tags": []
+    },
+    {
+      "id": "xmx9nr3vxd35",
+      "created": 1796429518701,
+      "title": "Ask gemente AC permission",
+      "desc": "",
+      "cat": "house",
+      "priority": "high",
+      "col": "backlog",
+      "due": "",
+      "tags": []
     }
   ],
   "cats": [
@@ -730,5 +741,5 @@
       ]
     }
   ],
-  "updated": 1796411320838
+  "updated": 1796429519703
 }
