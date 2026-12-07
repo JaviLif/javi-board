@@ -675,6 +675,17 @@
       "tags": [
         "xmwj4tc198a4"
       ]
+    },
+    {
+      "id": "xmxd0jjav9va",
+      "created": 1796632398967,
+      "title": "HX70-1 request to bring it to NE",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": []
     }
   ],
   "cats": [
@@ -741,5 +752,5 @@
       ]
     }
   ],
-  "updated": 1796631061326
+  "updated": 1796632399982
 }
