@@ -686,6 +686,19 @@
       "col": "todo",
       "due": "",
       "tags": []
+    },
+    {
+      "id": "xmxdd3kctm7g",
+      "created": 1796653488845,
+      "title": "CAT Batteries being charged with key switch",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": [
+        "xmx61znlwdgg"
+      ]
     }
   ],
   "cats": [
@@ -752,5 +765,5 @@
       ]
     }
   ],
-  "updated": 1796632399982
+  "updated": 1796653489848
 }
