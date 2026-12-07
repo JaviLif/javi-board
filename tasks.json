@@ -697,7 +697,8 @@
       "col": "todo",
       "due": "",
       "tags": [
-        "xmx61znlwdgg"
+        "xmx61znlwdgg",
+        "xmxde0in7q9k"
       ]
     }
   ],
@@ -748,6 +749,12 @@
           "label": "SOFTWARE",
           "color": "#6554c0",
           "bg": "#ede8ff"
+        },
+        {
+          "id": "xmxde0in7q9k",
+          "label": "SAM",
+          "color": "#00875a",
+          "bg": "#e3fcef"
         }
       ]
     },
@@ -765,5 +772,5 @@
       ]
     }
   ],
-  "updated": 1796653489848
+  "updated": 1796655027285
 }
