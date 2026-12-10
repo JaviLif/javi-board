@@ -1,6 +1,19 @@
 {
   "tasks": [
     {
+      "id": "xmx7cl36hnsk",
+      "created": 1796289829721,
+      "title": "V1800-5 Modell. @ Wirtgen Email",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "progress",
+      "due": "",
+      "tags": [
+        "xmx61znlwdgg"
+      ]
+    },
+    {
       "id": "xmwj4soglp5s",
       "created": 1794825558741,
       "title": "Oil Filter Modification. Richard",
@@ -592,19 +605,6 @@
       ]
     },
     {
-      "id": "xmx7cl36hnsk",
-      "created": 1796289829721,
-      "title": "V1800-5 Modell. @ Wirtgen Email",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": [
-        "xmx61znlwdgg"
-      ]
-    },
-    {
       "id": "xmx7kve7f8ge",
       "created": 1796303747499,
       "title": "ISO 9001 Investigate",
@@ -771,5 +771,5 @@
       ]
     }
   ],
-  "updated": 1796814252985
+  "updated": 1796893452600
 }
