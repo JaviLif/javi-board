@@ -165,6 +165,17 @@
       "tags": []
     },
     {
+      "id": "xmwpm2w2melt",
+      "created": 1795217385694,
+      "title": "Task: add gipsplaten on top of windows",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwuqrks5er0",
       "created": 1795527586805,
       "title": "Task: Plaster everything",
@@ -524,17 +535,6 @@
       "tags": []
     },
     {
-      "id": "xmwpm2w2melt",
-      "created": 1795217385694,
-      "title": "Task: add gipsplaten on top of windows",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "backlog",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwpm6ndm8ei",
       "created": 1795217561050,
       "title": "Task: remove fussbidenleiste",
@@ -771,5 +771,5 @@
       ]
     }
   ],
-  "updated": 1797231390661
+  "updated": 1797231394201
 }
