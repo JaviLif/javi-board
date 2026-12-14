@@ -154,6 +154,17 @@
       ]
     },
     {
+      "id": "xmwuqrks5er0",
+      "created": 1795527586805,
+      "title": "Task: Plaster everything",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwuqmq3g8ct",
       "created": 1795527360412,
       "title": "Electrical Order",
@@ -502,17 +513,6 @@
       "tags": []
     },
     {
-      "id": "xmwuqrks5er0",
-      "created": 1795527586805,
-      "title": "Task: Plaster everything",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwpm2w2melt",
       "created": 1795217385694,
       "title": "Task: add gipsplaten on top of windows",
@@ -771,5 +771,5 @@
       ]
     }
   ],
-  "updated": 1797231384431
+  "updated": 1797231388490
 }
