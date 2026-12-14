@@ -712,6 +712,19 @@
       "tags": [
         "xmxmxton1nyw"
       ]
+    },
+    {
+      "id": "xmxn2oeiwn9t",
+      "created": 1797240647048,
+      "title": "Sw comissioning test. Discharge with okug connectes",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "backlog",
+      "due": "",
+      "tags": [
+        "xmwj4sjgu6lp"
+      ]
     }
   ],
   "cats": [
@@ -790,5 +803,5 @@
       ]
     }
   ],
-  "updated": 1797238571785
+  "updated": 1797240648050
 }
