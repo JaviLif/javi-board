@@ -80,6 +80,17 @@
       "tags": []
     },
     {
+      "id": "xmx7lfdqwvas",
+      "created": 1796304680024,
+      "title": "ISO deadline 20.01.2027",
+      "desc": "",
+      "cat": "work",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwtc1s3n0mu",
       "created": 1795442402435,
       "title": "OBS DC Charging",
@@ -618,17 +629,6 @@
       ]
     },
     {
-      "id": "xmx7lfdqwvas",
-      "created": 1796304680024,
-      "title": "ISO deadline 20.01.2027",
-      "desc": "",
-      "cat": "work",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmx7li2uhkk9",
       "created": 1796304805865,
       "title": "Alex for everybody",
@@ -771,5 +771,5 @@
       ]
     }
   ],
-  "updated": 1797231394201
+  "updated": 1797231420109
 }
