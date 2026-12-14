@@ -154,6 +154,17 @@
       ]
     },
     {
+      "id": "xmwpm4c6naha",
+      "created": 1795217453231,
+      "title": "Taak: remove old switches",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "2026-11-25",
+      "tags": []
+    },
+    {
       "id": "xmwr3ku5i1l8",
       "created": 1795307242662,
       "title": "Task: remove windows frames",
@@ -445,17 +456,6 @@
       "tags": [
         "xmwkv4vc6uoq"
       ]
-    },
-    {
-      "id": "xmwpm4c6naha",
-      "created": 1795217453231,
-      "title": "Taak: remove old switches",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "2026-11-25",
-      "tags": []
     },
     {
       "id": "xmwuqohf8tl4",
@@ -771,5 +771,5 @@
       ]
     }
   ],
-  "updated": 1796893452600
+  "updated": 1797231374365
 }
