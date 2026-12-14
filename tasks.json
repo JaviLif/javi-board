@@ -154,6 +154,17 @@
       ]
     },
     {
+      "id": "xmwpm2cnhtpu",
+      "created": 1795217360525,
+      "title": "Task: remove paperwall",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwpm4c6naha",
       "created": 1795217453231,
       "title": "Taak: remove old switches",
@@ -480,17 +491,6 @@
       "tags": []
     },
     {
-      "id": "xmwpm2cnhtpu",
-      "created": 1795217360525,
-      "title": "Task: remove paperwall",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "progress",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwuqrks5er0",
       "created": 1795527586805,
       "title": "Task: Plaster everything",
@@ -771,5 +771,5 @@
       ]
     }
   ],
-  "updated": 1797231374365
+  "updated": 1797231377141
 }
