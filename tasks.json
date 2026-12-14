@@ -154,6 +154,17 @@
       ]
     },
     {
+      "id": "xmws4lfaaks9",
+      "created": 1795369415842,
+      "title": "Task build hanging door",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmwuqrks5er0",
       "created": 1795527586805,
       "title": "Task: Plaster everything",
@@ -546,17 +557,6 @@
       "tags": []
     },
     {
-      "id": "xmws4lfaaks9",
-      "created": 1795369415842,
-      "title": "Task build hanging door",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmwkv5i308dw",
       "created": 1794930293196,
       "title": "Ask Permission to gemeente for isolation pir 120mm ok?",
@@ -771,5 +771,5 @@
       ]
     }
   ],
-  "updated": 1797231388490
+  "updated": 1797231390661
 }
