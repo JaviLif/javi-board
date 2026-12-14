@@ -154,6 +154,17 @@
       ]
     },
     {
+      "id": "xmwuqmq3g8ct",
+      "created": 1795527360412,
+      "title": "Electrical Order",
+      "desc": "Measure and count how many Ib",
+      "cat": "house",
+      "priority": "high",
+      "col": "done",
+      "due": "2026-11-24",
+      "tags": []
+    },
+    {
       "id": "xmwpm2cnhtpu",
       "created": 1795217360525,
       "title": "Task: remove paperwall",
@@ -535,17 +546,6 @@
       "tags": []
     },
     {
-      "id": "xmwuqmq3g8ct",
-      "created": 1795527360412,
-      "title": "Electrical Order",
-      "desc": "Measure and count how many Ib",
-      "cat": "house",
-      "priority": "high",
-      "col": "progress",
-      "due": "2026-11-24",
-      "tags": []
-    },
-    {
       "id": "xmws4lfaaks9",
       "created": 1795369415842,
       "title": "Task build hanging door",
@@ -771,5 +771,5 @@
       ]
     }
   ],
-  "updated": 1797231377141
+  "updated": 1797231384431
 }
