@@ -165,6 +165,17 @@
       ]
     },
     {
+      "id": "xmxoeykivfnr",
+      "created": 1797321742951,
+      "title": "Ests mama",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "done",
+      "due": "",
+      "tags": []
+    },
+    {
       "id": "xmws4lfaaks9",
       "created": 1795369415842,
       "title": "Task build hanging door",
@@ -727,17 +738,6 @@
       ]
     },
     {
-      "id": "xmxoeykivfnr",
-      "created": 1797321742951,
-      "title": "Ests mama",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "backlog",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmxoeyu4dnsm",
       "created": 1797321755389,
       "title": "Orders for AC installation",
@@ -836,5 +836,5 @@
       ]
     }
   ],
-  "updated": 1797375110413
+  "updated": 1797375114188
 }
