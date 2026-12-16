@@ -898,7 +898,7 @@
       "desc": "",
       "cat": "house",
       "priority": "medium",
-      "col": "progress",
+      "col": "review",
       "due": "",
       "tags": []
     }
@@ -979,5 +979,5 @@
       ]
     }
   ],
-  "updated": 1797436684219
+  "updated": 1797436689593
 }
