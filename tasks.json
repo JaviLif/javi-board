@@ -802,6 +802,17 @@
       "col": "todo",
       "due": "",
       "tags": []
+    },
+    {
+      "id": "xmxpd7zle4tx",
+      "created": 1797379289330,
+      "title": "Finish Electric + Install Sockets and lights",
+      "desc": "",
+      "cat": "house",
+      "priority": "medium",
+      "col": "todo",
+      "due": "",
+      "tags": []
     }
   ],
   "cats": [
@@ -880,5 +891,5 @@
       ]
     }
   ],
-  "updated": 1797379268184
+  "updated": 1797379290345
 }
