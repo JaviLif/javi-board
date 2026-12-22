@@ -859,17 +859,6 @@
       "tags": []
     },
     {
-      "id": "xmxpzhi9fgvx",
-      "created": 1797416684979,
-      "title": "Bring Trash to Recycling Point",
-      "desc": "",
-      "cat": "house",
-      "priority": "medium",
-      "col": "todo",
-      "due": "",
-      "tags": []
-    },
-    {
       "id": "xmxpzhoxadev",
       "created": 1797416693614,
       "title": "Bring Hornbach Parts",
@@ -979,5 +968,5 @@
       ]
     }
   ],
-  "updated": 1797436692361
+  "updated": 1797903900417
 }
